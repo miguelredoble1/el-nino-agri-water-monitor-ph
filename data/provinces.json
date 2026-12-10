@@ -1,0 +1,1829 @@
+{
+  "Abra": {
+    "rainfall_pct_normal": 48,
+    "rainfall_mm_latest": 49.9,
+    "normal_mm_latest": 103.3,
+    "ndvi_anomaly": -0.038,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [115, 31, 101, 56, 86, 37, 65, 57, 171, 86, 34, 48],
+    "elnino_comparison": {
+      "y2015_16_pct": 116,
+      "y2015_16_driest_pct": 29,
+      "y2023_24_pct": 50,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Tobacco"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -14,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Corn are facing dry soil and heat compared to the past 5 years. Farms could lose about 14% of their harvest if dry weather keeps up."
+    }
+  },
+  "Agusan del Norte": {
+    "rainfall_pct_normal": 76,
+    "rainfall_mm_latest": 140.4,
+    "normal_mm_latest": 185.7,
+    "ndvi_anomaly": -0.018,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [61, 49, 198, 63, 36, 88, 51, 85, 26, 96, 76, 76],
+    "elnino_comparison": {
+      "y2015_16_pct": 64,
+      "y2015_16_driest_pct": 5,
+      "y2023_24_pct": 56,
+      "y2023_24_driest_pct": 32
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coconut are growing close to normal compared to the past 5 years (+2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Agusan del Sur": {
+    "rainfall_pct_normal": 149,
+    "rainfall_mm_latest": 311.5,
+    "normal_mm_latest": 209,
+    "ndvi_anomaly": 0.045,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [100, 42, 281, 102, 87, 152, 108, 182, 35, 173, 172, 149],
+    "elnino_comparison": {
+      "y2015_16_pct": 57,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 104,
+      "y2023_24_driest_pct": 39
+    },
+    "staple_crops": ["Rice (Palay)","Oil Palm","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Oil Palm are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Aklan": {
+    "rainfall_pct_normal": 105,
+    "rainfall_mm_latest": 280.4,
+    "normal_mm_latest": 267.8,
+    "ndvi_anomaly": 0.035,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [77, 83, 199, 65, 34, 66, 76, 86, 79, 99, 103, 105],
+    "elnino_comparison": {
+      "y2015_16_pct": 56,
+      "y2015_16_driest_pct": 18,
+      "y2023_24_pct": 91,
+      "y2023_24_driest_pct": 59
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coconut are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Albay": {
+    "rainfall_pct_normal": 52,
+    "rainfall_mm_latest": 90.8,
+    "normal_mm_latest": 174.3,
+    "ndvi_anomaly": -0.052,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [78, 123, 163, 20, 21, 31, 54, 76, 78, 76, 81, 52],
+    "elnino_comparison": {
+      "y2015_16_pct": 63,
+      "y2015_16_driest_pct": 21,
+      "y2023_24_pct": 67,
+      "y2023_24_driest_pct": 32
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Abaca"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -18,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Coconut are facing dry soil and heat compared to the past 5 years. Farms could lose about 18% of their harvest if dry weather keeps up."
+    }
+  },
+  "Antique": {
+    "rainfall_pct_normal": 42,
+    "rainfall_mm_latest": 78.7,
+    "normal_mm_latest": 189.5,
+    "ndvi_anomaly": -0.06,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [91, 161, 299, 58, 41, 68, 56, 95, 115, 59, 75, 42],
+    "elnino_comparison": {
+      "y2015_16_pct": 55,
+      "y2015_16_driest_pct": 1,
+      "y2023_24_pct": 55,
+      "y2023_24_driest_pct": 24
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Mungbean"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -24,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Coconut are facing dry soil and heat compared to the past 5 years. Farms could lose about 24% of their harvest if dry weather keeps up."
+    }
+  },
+  "Apayao": {
+    "rainfall_pct_normal": 73,
+    "rainfall_mm_latest": 233.8,
+    "normal_mm_latest": 320.3,
+    "ndvi_anomaly": -0.008,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [93, 98, 67, 49, 40, 30, 80, 86, 112, 79, 49, 73],
+    "elnino_comparison": {
+      "y2015_16_pct": 114,
+      "y2015_16_driest_pct": 42,
+      "y2023_24_pct": 62,
+      "y2023_24_driest_pct": 27
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Corn are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Aurora": {
+    "rainfall_pct_normal": 52,
+    "rainfall_mm_latest": 190.6,
+    "normal_mm_latest": 369.6,
+    "ndvi_anomaly": -0.034,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [79, 69, 112, 54, 39, 55, 57, 92, 210, 61, 39, 52],
+    "elnino_comparison": {
+      "y2015_16_pct": 88,
+      "y2015_16_driest_pct": 30,
+      "y2023_24_pct": 65,
+      "y2023_24_driest_pct": 37
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -12,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Coconut and Rice (Palay) are getting less water than usual compared to the past 5 years (about 12% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Basilan": {
+    "rainfall_pct_normal": 102,
+    "rainfall_mm_latest": 202.4,
+    "normal_mm_latest": 198.1,
+    "ndvi_anomaly": 0.021,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [148, 81, 109, 95, 114, 235, 94, 102, 20, 66, 160, 102],
+    "elnino_comparison": {
+      "y2015_16_pct": 51,
+      "y2015_16_driest_pct": 19,
+      "y2023_24_pct": 85,
+      "y2023_24_driest_pct": 51
+    },
+    "staple_crops": ["Coconut","Rubber","Cassava"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rubber are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Bataan": {
+    "rainfall_pct_normal": 84,
+    "rainfall_mm_latest": 89.5,
+    "normal_mm_latest": 106.1,
+    "ndvi_anomaly": 0.007,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [53, 211, 100, 46, 58, 72, 83, 82, 286, 139, 56, 84],
+    "elnino_comparison": {
+      "y2015_16_pct": 112,
+      "y2015_16_driest_pct": 5,
+      "y2023_24_pct": 69,
+      "y2023_24_driest_pct": 34
+    },
+    "staple_crops": ["Rice (Palay)","Mango","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Mango are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Batanes": {
+    "rainfall_pct_normal": 50,
+    "rainfall_mm_latest": 89.8,
+    "normal_mm_latest": 179.4,
+    "ndvi_anomaly": -0.033,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [51, 55, 77, 131, 34, 18, 128, 63, 139, 60, 117, 50],
+    "elnino_comparison": {
+      "y2015_16_pct": 82,
+      "y2015_16_driest_pct": 27,
+      "y2023_24_pct": 75,
+      "y2023_24_driest_pct": 15
+    },
+    "staple_crops": ["Root Crops (Ubi/Wakay)","Garlic","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -12,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Root Crops (Ubi/Wakay) and Garlic are getting less water than usual compared to the past 5 years (about 12% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Batangas": {
+    "rainfall_pct_normal": 61,
+    "rainfall_mm_latest": 76.8,
+    "normal_mm_latest": 126.7,
+    "ndvi_anomaly": -0.018,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [22, 85, 72, 33, 27, 32, 62, 48, 172, 70, 49, 61],
+    "elnino_comparison": {
+      "y2015_16_pct": 105,
+      "y2015_16_driest_pct": 16,
+      "y2023_24_pct": 52,
+      "y2023_24_driest_pct": 14
+    },
+    "staple_crops": ["Sugarcane","Coffee","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -8,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Sugarcane and Coffee are getting less water than usual compared to the past 5 years (about 8% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Benguet": {
+    "rainfall_pct_normal": 79,
+    "rainfall_mm_latest": 117.8,
+    "normal_mm_latest": 148.3,
+    "ndvi_anomaly": -0.022,
+    "dam_name": "Ambuklao",
+    "dam_level_pct": 55,
+    "rainfall_12mo": [120, 126, 108, 85, 36, 43, 47, 52, 223, 115, 40, 79],
+    "elnino_comparison": {
+      "y2015_16_pct": 100,
+      "y2015_16_driest_pct": 3,
+      "y2023_24_pct": 75,
+      "y2023_24_driest_pct": 21
+    },
+    "staple_crops": ["Highland Vegetables","Strawberry","Potato"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Highland Vegetables and Strawberry are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Biliran": {
+    "rainfall_pct_normal": 81,
+    "rainfall_mm_latest": 128.5,
+    "normal_mm_latest": 159.6,
+    "ndvi_anomaly": -0.003,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [82, 180, 288, 71, 50, 95, 65, 93, 63, 90, 98, 81],
+    "elnino_comparison": {
+      "y2015_16_pct": 42,
+      "y2015_16_driest_pct": 5,
+      "y2023_24_pct": 64,
+      "y2023_24_driest_pct": 27
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coconut are growing close to normal compared to the past 5 years (+2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Bohol": {
+    "rainfall_pct_normal": 63,
+    "rainfall_mm_latest": 155.7,
+    "normal_mm_latest": 247.4,
+    "ndvi_anomaly": -0.027,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [94, 57, 247, 76, 45, 69, 71, 106, 26, 92, 140, 63],
+    "elnino_comparison": {
+      "y2015_16_pct": 55,
+      "y2015_16_driest_pct": 12,
+      "y2023_24_pct": 48,
+      "y2023_24_driest_pct": 25
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Root Crops (Cassava)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -10,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Coconut are getting less water than usual compared to the past 5 years (about 10% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Bukidnon": {
+    "rainfall_pct_normal": 80,
+    "rainfall_mm_latest": 160.4,
+    "normal_mm_latest": 200.7,
+    "ndvi_anomaly": 0.041,
+    "dam_name": "Pulangi IV",
+    "dam_level_pct": 71,
+    "rainfall_12mo": [90, 92, 196, 90, 72, 129, 134, 254, 82, 183, 153, 80],
+    "elnino_comparison": {
+      "y2015_16_pct": 48,
+      "y2015_16_driest_pct": 11,
+      "y2023_24_pct": 80,
+      "y2023_24_driest_pct": 37
+    },
+    "staple_crops": ["Yellow Corn","Pineapple","Sugarcane"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 0,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Yellow Corn and Pineapple are growing close to normal compared to the past 5 years (+0% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Bulacan": {
+    "rainfall_pct_normal": 74,
+    "rainfall_mm_latest": 90.6,
+    "normal_mm_latest": 122.5,
+    "ndvi_anomaly": -0.018,
+    "dam_name": "Angat",
+    "dam_level_pct": 48,
+    "rainfall_12mo": [81, 87, 145, 28, 55, 44, 65, 60, 166, 97, 45, 74],
+    "elnino_comparison": {
+      "y2015_16_pct": 104,
+      "y2015_16_driest_pct": 2,
+      "y2023_24_pct": 79,
+      "y2023_24_driest_pct": 5
+    },
+    "staple_crops": ["Rice (Palay)","Mango","Vegetables"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Mango are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Cagayan": {
+    "rainfall_pct_normal": 71,
+    "rainfall_mm_latest": 172,
+    "normal_mm_latest": 243.2,
+    "ndvi_anomaly": -0.036,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [103, 87, 60, 69, 82, 28, 69, 103, 105, 71, 59, 71],
+    "elnino_comparison": {
+      "y2015_16_pct": 85,
+      "y2015_16_driest_pct": 34,
+      "y2023_24_pct": 58,
+      "y2023_24_driest_pct": 25
+    },
+    "staple_crops": ["Rice (Palay)","Yellow Corn","Peanut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -8,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Yellow Corn are getting less water than usual compared to the past 5 years (about 8% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Camarines Norte": {
+    "rainfall_pct_normal": 81,
+    "rainfall_mm_latest": 241.7,
+    "normal_mm_latest": 299.2,
+    "ndvi_anomaly": -0.015,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [57, 142, 160, 36, 23, 25, 64, 69, 92, 62, 87, 81],
+    "elnino_comparison": {
+      "y2015_16_pct": 65,
+      "y2015_16_driest_pct": 37,
+      "y2023_24_pct": 77,
+      "y2023_24_driest_pct": 44
+    },
+    "staple_crops": ["Coconut","Pineapple","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Pineapple are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Camarines Sur": {
+    "rainfall_pct_normal": 51,
+    "rainfall_mm_latest": 102.8,
+    "normal_mm_latest": 201.2,
+    "ndvi_anomaly": -0.052,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [102, 237, 168, 38, 54, 27, 50, 74, 90, 69, 61, 51],
+    "elnino_comparison": {
+      "y2015_16_pct": 64,
+      "y2015_16_driest_pct": 29,
+      "y2023_24_pct": 65,
+      "y2023_24_driest_pct": 32
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -16,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Coconut are facing dry soil and heat compared to the past 5 years. Farms could lose about 16% of their harvest if dry weather keeps up."
+    }
+  },
+  "Camiguin": {
+    "rainfall_pct_normal": 74,
+    "rainfall_mm_latest": 146.1,
+    "normal_mm_latest": 196.7,
+    "ndvi_anomaly": -0.005,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [134, 55, 315, 142, 42, 173, 87, 149, 60, 109, 137, 74],
+    "elnino_comparison": {
+      "y2015_16_pct": 39,
+      "y2015_16_driest_pct": 0,
+      "y2023_24_pct": 54,
+      "y2023_24_driest_pct": 9
+    },
+    "staple_crops": ["Coconut","Lanzones","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Lanzones are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Capiz": {
+    "rainfall_pct_normal": 56,
+    "rainfall_mm_latest": 159,
+    "normal_mm_latest": 285.7,
+    "ndvi_anomaly": -0.024,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [65, 69, 154, 31, 27, 62, 94, 72, 46, 90, 117, 56],
+    "elnino_comparison": {
+      "y2015_16_pct": 61,
+      "y2015_16_driest_pct": 25,
+      "y2023_24_pct": 69,
+      "y2023_24_driest_pct": 23
+    },
+    "staple_crops": ["Rice (Palay)","Sugarcane","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -12,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Sugarcane are getting less water than usual compared to the past 5 years (about 12% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Catanduanes": {
+    "rainfall_pct_normal": 86,
+    "rainfall_mm_latest": 223.6,
+    "normal_mm_latest": 260.5,
+    "ndvi_anomaly": 0.012,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [144, 294, 261, 65, 36, 53, 64, 91, 56, 85, 97, 86],
+    "elnino_comparison": {
+      "y2015_16_pct": 54,
+      "y2015_16_driest_pct": 20,
+      "y2023_24_pct": 98,
+      "y2023_24_driest_pct": 51
+    },
+    "staple_crops": ["Abaca","Coconut","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Abaca and Coconut are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Cavite": {
+    "rainfall_pct_normal": 62,
+    "rainfall_mm_latest": 79.4,
+    "normal_mm_latest": 128.3,
+    "ndvi_anomaly": -0.036,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [40, 82, 55, 18, 39, 41, 58, 44, 146, 84, 58, 62],
+    "elnino_comparison": {
+      "y2015_16_pct": 102,
+      "y2015_16_driest_pct": 9,
+      "y2023_24_pct": 55,
+      "y2023_24_driest_pct": 19
+    },
+    "staple_crops": ["Coffee","Pineapple","Vegetables"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -10,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Coffee and Pineapple are getting less water than usual compared to the past 5 years (about 10% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Cebu": {
+    "rainfall_pct_normal": 52,
+    "rainfall_mm_latest": 130.6,
+    "normal_mm_latest": 253.4,
+    "ndvi_anomaly": -0.015,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [106, 121, 280, 66, 47, 84, 69, 92, 19, 84, 131, 52],
+    "elnino_comparison": {
+      "y2015_16_pct": 58,
+      "y2015_16_driest_pct": 15,
+      "y2023_24_pct": 62,
+      "y2023_24_driest_pct": 31
+    },
+    "staple_crops": ["Corn","Coconut","Mango"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -11,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Corn and Coconut are getting less water than usual compared to the past 5 years (about 11% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "City of Isabela": {
+    "rainfall_pct_normal": 99,
+    "rainfall_mm_latest": 211.2,
+    "normal_mm_latest": 212.5,
+    "ndvi_anomaly": 0.042,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [241, 91, 123, 83, 134, 220, 110, 136, 15, 81, 157, 99],
+    "elnino_comparison": {
+      "y2015_16_pct": 49,
+      "y2015_16_driest_pct": 18,
+      "y2023_24_pct": 107,
+      "y2023_24_driest_pct": 46
+    },
+    "staple_crops": ["Coconut","Rubber","Cassava"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rubber are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Compostela Valley": {
+    "rainfall_pct_normal": 56,
+    "rainfall_mm_latest": 182.4,
+    "normal_mm_latest": 328,
+    "ndvi_anomaly": -0.025,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [76, 49, 150, 50, 34, 73, 63, 124, 8, 113, 110, 56],
+    "elnino_comparison": {
+      "y2015_16_pct": 89,
+      "y2015_16_driest_pct": 32,
+      "y2023_24_pct": 54,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Banana (Cavendish)","Coconut","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -10,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Banana (Cavendish) and Coconut are getting less water than usual compared to the past 5 years (about 10% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Cotabato": {
+    "rainfall_pct_normal": 121,
+    "rainfall_mm_latest": 198.2,
+    "normal_mm_latest": 164,
+    "ndvi_anomaly": 0.042,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [174, 77, 277, 86, 85, 182, 91, 167, 16, 86, 112, 121],
+    "elnino_comparison": {
+      "y2015_16_pct": 30,
+      "y2015_16_driest_pct": 3,
+      "y2023_24_pct": 136,
+      "y2023_24_driest_pct": 40
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Rubber"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Corn are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Cotabato City": {
+    "rainfall_pct_normal": 74,
+    "rainfall_mm_latest": 156.9,
+    "normal_mm_latest": 211,
+    "ndvi_anomaly": -0.028,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [152, 42, 174, 65, 61, 93, 57, 135, 19, 64, 97, 74],
+    "elnino_comparison": {
+      "y2015_16_pct": 71,
+      "y2015_16_driest_pct": 12,
+      "y2023_24_pct": 82,
+      "y2023_24_driest_pct": 36
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -8,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Corn are getting less water than usual compared to the past 5 years (about 8% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Davao del Norte": {
+    "rainfall_pct_normal": 134,
+    "rainfall_mm_latest": 214.4,
+    "normal_mm_latest": 159.9,
+    "ndvi_anomaly": 0.045,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [149, 75, 315, 99, 76, 200, 95, 225, 24, 191, 194, 134],
+    "elnino_comparison": {
+      "y2015_16_pct": 49,
+      "y2015_16_driest_pct": 25,
+      "y2023_24_pct": 120,
+      "y2023_24_driest_pct": 43
+    },
+    "staple_crops": ["Banana (Cavendish)","Coconut","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Banana (Cavendish) and Coconut are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Davao del Sur": {
+    "rainfall_pct_normal": 79,
+    "rainfall_mm_latest": 184.1,
+    "normal_mm_latest": 234.2,
+    "ndvi_anomaly": 0,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [111, 77, 176, 87, 83, 187, 150, 278, 50, 136, 138, 79],
+    "elnino_comparison": {
+      "y2015_16_pct": 51,
+      "y2015_16_driest_pct": 12,
+      "y2023_24_pct": 89,
+      "y2023_24_driest_pct": 32
+    },
+    "staple_crops": ["Coconut","Banana","Cacao"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Banana are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Davao Occidental": {
+    "rainfall_pct_normal": 89,
+    "rainfall_mm_latest": 164.8,
+    "normal_mm_latest": 184.9,
+    "ndvi_anomaly": 0.005,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [129, 57, 145, 90, 94, 163, 110, 177, 25, 59, 122, 89],
+    "elnino_comparison": {
+      "y2015_16_pct": 50,
+      "y2015_16_driest_pct": 18,
+      "y2023_24_pct": 75,
+      "y2023_24_driest_pct": 18
+    },
+    "staple_crops": ["Coconut","Corn","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Corn are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Davao Oriental": {
+    "rainfall_pct_normal": 93,
+    "rainfall_mm_latest": 236.4,
+    "normal_mm_latest": 253,
+    "ndvi_anomaly": 0.015,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [72, 49, 143, 146, 44, 106, 87, 128, 26, 58, 101, 93],
+    "elnino_comparison": {
+      "y2015_16_pct": 68,
+      "y2015_16_driest_pct": 19,
+      "y2023_24_pct": 72,
+      "y2023_24_driest_pct": 25
+    },
+    "staple_crops": ["Coconut","Corn","Abaca"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Corn are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Dinagat Islands": {
+    "rainfall_pct_normal": 76,
+    "rainfall_mm_latest": 249,
+    "normal_mm_latest": 327.8,
+    "ndvi_anomaly": -0.004,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [82, 82, 121, 64, 75, 108, 112, 161, 37, 127, 123, 76],
+    "elnino_comparison": {
+      "y2015_16_pct": 56,
+      "y2015_16_driest_pct": 22,
+      "y2023_24_pct": 57,
+      "y2023_24_driest_pct": 33
+    },
+    "staple_crops": ["Coconut","Cassava","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Cassava are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Eastern Samar": {
+    "rainfall_pct_normal": 94,
+    "rainfall_mm_latest": 314.9,
+    "normal_mm_latest": 336.3,
+    "ndvi_anomaly": 0.015,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [76, 128, 259, 73, 43, 67, 72, 94, 17, 84, 83, 94],
+    "elnino_comparison": {
+      "y2015_16_pct": 41,
+      "y2015_16_driest_pct": 14,
+      "y2023_24_pct": 77,
+      "y2023_24_driest_pct": 48
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Guimaras": {
+    "rainfall_pct_normal": 27,
+    "rainfall_mm_latest": 40.6,
+    "normal_mm_latest": 152.7,
+    "ndvi_anomaly": -0.048,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [57, 167, 214, 11, 26, 53, 68, 96, 79, 82, 102, 27],
+    "elnino_comparison": {
+      "y2015_16_pct": 61,
+      "y2015_16_driest_pct": 4,
+      "y2023_24_pct": 40,
+      "y2023_24_driest_pct": 9
+    },
+    "staple_crops": ["Mango","Rice (Palay)","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -20,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Mango and Rice (Palay) are facing dry soil and heat compared to the past 5 years. Farms could lose about 20% of their harvest if dry weather keeps up."
+    }
+  },
+  "Ifugao": {
+    "rainfall_pct_normal": 85,
+    "rainfall_mm_latest": 163.3,
+    "normal_mm_latest": 193.1,
+    "ndvi_anomaly": -0.017,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [116, 27, 39, 39, 27, 44, 63, 53, 68, 70, 40, 85],
+    "elnino_comparison": {
+      "y2015_16_pct": 97,
+      "y2015_16_driest_pct": 20,
+      "y2023_24_pct": 57,
+      "y2023_24_driest_pct": 8
+    },
+    "staple_crops": ["Heirloom Rice","Corn","Coffee"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Heirloom Rice and Corn are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Ilocos Norte": {
+    "rainfall_pct_normal": 18,
+    "rainfall_mm_latest": 19,
+    "normal_mm_latest": 107.6,
+    "ndvi_anomaly": -0.069,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [13, 22, 77, 72, 41, 26, 85, 100, 153, 98, 50, 18],
+    "elnino_comparison": {
+      "y2015_16_pct": 105,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 65,
+      "y2023_24_driest_pct": 6
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Garlic \u0026 Onion"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -27,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Corn are facing dry soil and heat compared to the past 5 years. Farms could lose about 27% of their harvest if dry weather keeps up."
+    }
+  },
+  "Ilocos Sur": {
+    "rainfall_pct_normal": 50,
+    "rainfall_mm_latest": 49.3,
+    "normal_mm_latest": 98.8,
+    "ndvi_anomaly": -0.039,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [42, 44, 68, 58, 41, 36, 54, 59, 175, 79, 32, 50],
+    "elnino_comparison": {
+      "y2015_16_pct": 125,
+      "y2015_16_driest_pct": 38,
+      "y2023_24_pct": 67,
+      "y2023_24_driest_pct": 24
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Tobacco"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -13,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Corn are getting less water than usual compared to the past 5 years (about 13% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Iloilo": {
+    "rainfall_pct_normal": 46,
+    "rainfall_mm_latest": 97,
+    "normal_mm_latest": 211.6,
+    "ndvi_anomaly": -0.024,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [85, 125, 269, 54, 23, 90, 103, 104, 45, 120, 150, 46],
+    "elnino_comparison": {
+      "y2015_16_pct": 46,
+      "y2015_16_driest_pct": 14,
+      "y2023_24_pct": 64,
+      "y2023_24_driest_pct": 17
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Sugarcane"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -14,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Corn are getting less water than usual compared to the past 5 years (about 14% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Isabela": {
+    "rainfall_pct_normal": 127,
+    "rainfall_mm_latest": 244.3,
+    "normal_mm_latest": 193,
+    "ndvi_anomaly": 0.035,
+    "dam_name": "Magat",
+    "dam_level_pct": 62,
+    "rainfall_12mo": [210, 148, 74, 51, 27, 52, 91, 54, 160, 106, 40, 127],
+    "elnino_comparison": {
+      "y2015_16_pct": 60,
+      "y2015_16_driest_pct": 15,
+      "y2023_24_pct": 61,
+      "y2023_24_driest_pct": 26
+    },
+    "staple_crops": ["Yellow Corn","Rice (Palay)","Mungbean"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Yellow Corn and Rice (Palay) are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Kalinga": {
+    "rainfall_pct_normal": 85,
+    "rainfall_mm_latest": 229.8,
+    "normal_mm_latest": 270.2,
+    "ndvi_anomaly": 0.003,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [87, 60, 53, 60, 25, 27, 80, 67, 120, 88, 54, 85],
+    "elnino_comparison": {
+      "y2015_16_pct": 107,
+      "y2015_16_driest_pct": 26,
+      "y2023_24_pct": 56,
+      "y2023_24_driest_pct": 14
+    },
+    "staple_crops": ["Rice (Palay)","Coffee","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coffee are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "La Union": {
+    "rainfall_pct_normal": 53,
+    "rainfall_mm_latest": 66.6,
+    "normal_mm_latest": 125.3,
+    "ndvi_anomaly": -0.024,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [76, 39, 39, 52, 32, 32, 56, 52, 220, 101, 33, 53],
+    "elnino_comparison": {
+      "y2015_16_pct": 114,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 59,
+      "y2023_24_driest_pct": 14
+    },
+    "staple_crops": ["Rice (Palay)","Tobacco","Mango"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -13,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Tobacco are getting less water than usual compared to the past 5 years (about 13% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Laguna": {
+    "rainfall_pct_normal": 70,
+    "rainfall_mm_latest": 95.2,
+    "normal_mm_latest": 136.3,
+    "ndvi_anomaly": -0.015,
+    "dam_name": "Caliraya",
+    "dam_level_pct": 68,
+    "rainfall_12mo": [25, 103, 158, 21, 20, 28, 68, 58, 127, 63, 50, 70],
+    "elnino_comparison": {
+      "y2015_16_pct": 86,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 74,
+      "y2023_24_driest_pct": 25
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -6,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Coconut are getting less water than usual compared to the past 5 years (about 6% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Lanao del Norte": {
+    "rainfall_pct_normal": 120,
+    "rainfall_mm_latest": 354.1,
+    "normal_mm_latest": 294.3,
+    "ndvi_anomaly": 0.045,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [122, 73, 193, 86, 74, 114, 73, 133, 28, 73, 133, 120],
+    "elnino_comparison": {
+      "y2015_16_pct": 56,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 94,
+      "y2023_24_driest_pct": 71
+    },
+    "staple_crops": ["Coconut","Corn","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Corn are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Lanao del Sur": {
+    "rainfall_pct_normal": 90,
+    "rainfall_mm_latest": 360.7,
+    "normal_mm_latest": 400.5,
+    "ndvi_anomaly": -0.008,
+    "dam_name": "Lake Lanao (Agus I)",
+    "dam_level_pct": 74,
+    "rainfall_12mo": [101, 39, 119, 38, 41, 97, 55, 74, 9, 33, 79, 90],
+    "elnino_comparison": {
+      "y2015_16_pct": 73,
+      "y2015_16_driest_pct": 24,
+      "y2023_24_pct": 70,
+      "y2023_24_driest_pct": 46
+    },
+    "staple_crops": ["Corn","Rice (Palay)","Coffee"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 0,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Corn and Rice (Palay) are growing close to normal compared to the past 5 years (+0% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Leyte": {
+    "rainfall_pct_normal": 73,
+    "rainfall_mm_latest": 139.9,
+    "normal_mm_latest": 190.7,
+    "ndvi_anomaly": -0.002,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [73, 137, 216, 79, 47, 71, 81, 108, 51, 106, 120, 73],
+    "elnino_comparison": {
+      "y2015_16_pct": 53,
+      "y2015_16_driest_pct": 13,
+      "y2023_24_pct": 55,
+      "y2023_24_driest_pct": 28
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Sugarcane"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coconut are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Maguindanao": {
+    "rainfall_pct_normal": 101,
+    "rainfall_mm_latest": 183.7,
+    "normal_mm_latest": 181.6,
+    "ndvi_anomaly": 0.017,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [215, 60, 221, 107, 74, 161, 92, 172, 18, 84, 123, 101],
+    "elnino_comparison": {
+      "y2015_16_pct": 47,
+      "y2015_16_driest_pct": 5,
+      "y2023_24_pct": 120,
+      "y2023_24_driest_pct": 55
+    },
+    "staple_crops": ["Corn","Rice (Palay)","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Corn and Rice (Palay) are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Marinduque": {
+    "rainfall_pct_normal": 60,
+    "rainfall_mm_latest": 136.3,
+    "normal_mm_latest": 226,
+    "ndvi_anomaly": -0.026,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [81, 136, 187, 54, 50, 92, 132, 82, 89, 92, 93, 60],
+    "elnino_comparison": {
+      "y2015_16_pct": 66,
+      "y2015_16_driest_pct": 34,
+      "y2023_24_pct": 90,
+      "y2023_24_driest_pct": 36
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -10,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Coconut and Rice (Palay) are getting less water than usual compared to the past 5 years (about 10% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Masbate": {
+    "rainfall_pct_normal": 44,
+    "rainfall_mm_latest": 57.6,
+    "normal_mm_latest": 131.2,
+    "ndvi_anomaly": -0.055,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [61, 118, 162, 20, 13, 45, 61, 81, 45, 72, 99, 44],
+    "elnino_comparison": {
+      "y2015_16_pct": 48,
+      "y2015_16_driest_pct": 11,
+      "y2023_24_pct": 51,
+      "y2023_24_driest_pct": 17
+    },
+    "staple_crops": ["Corn","Coconut","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -23,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Corn and Coconut are facing dry soil and heat compared to the past 5 years. Farms could lose about 23% of their harvest if dry weather keeps up."
+    }
+  },
+  "Misamis Occidental": {
+    "rainfall_pct_normal": 143,
+    "rainfall_mm_latest": 476.4,
+    "normal_mm_latest": 333.9,
+    "ndvi_anomaly": 0.045,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [132, 83, 164, 122, 93, 99, 71, 141, 30, 97, 154, 143],
+    "elnino_comparison": {
+      "y2015_16_pct": 38,
+      "y2015_16_driest_pct": 5,
+      "y2023_24_pct": 122,
+      "y2023_24_driest_pct": 56
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Misamis Oriental": {
+    "rainfall_pct_normal": 49,
+    "rainfall_mm_latest": 135,
+    "normal_mm_latest": 277.3,
+    "ndvi_anomaly": -0.035,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [115, 52, 164, 90, 44, 76, 54, 90, 26, 51, 86, 49],
+    "elnino_comparison": {
+      "y2015_16_pct": 71,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 56,
+      "y2023_24_driest_pct": 35
+    },
+    "staple_crops": ["Coconut","Corn","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -14,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Coconut and Corn are getting less water than usual compared to the past 5 years (about 14% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Mountain Province": {
+    "rainfall_pct_normal": 104,
+    "rainfall_mm_latest": 294.1,
+    "normal_mm_latest": 281.6,
+    "ndvi_anomaly": 0.019,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [143, 151, 113, 127, 51, 43, 67, 66, 80, 76, 33, 104],
+    "elnino_comparison": {
+      "y2015_16_pct": 75,
+      "y2015_16_driest_pct": 9,
+      "y2023_24_pct": 75,
+      "y2023_24_driest_pct": 20
+    },
+    "staple_crops": ["Highland Vegetables","Heirloom Rice","Citrus"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Highland Vegetables and Heirloom Rice are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "NCR, City of Manila, First District": {
+    "rainfall_pct_normal": 127,
+    "rainfall_mm_latest": 122.5,
+    "normal_mm_latest": 96.2,
+    "ndvi_anomaly": 0.045,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [75, 145, 221, 96, 50, 62, 83, 70, 181, 112, 73, 127],
+    "elnino_comparison": {
+      "y2015_16_pct": 91,
+      "y2015_16_driest_pct": 2,
+      "y2023_24_pct": 90,
+      "y2023_24_driest_pct": 34
+    },
+    "staple_crops": ["Urban Leafy Greens","Rice Supply Hub","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Urban Leafy Greens and Rice Supply Hub are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "NCR, Fourth District": {
+    "rainfall_pct_normal": 99,
+    "rainfall_mm_latest": 90.1,
+    "normal_mm_latest": 90.9,
+    "ndvi_anomaly": 0.022,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [60, 68, 209, 52, 50, 80, 74, 57, 182, 101, 59, 99],
+    "elnino_comparison": {
+      "y2015_16_pct": 95,
+      "y2015_16_driest_pct": 2,
+      "y2023_24_pct": 83,
+      "y2023_24_driest_pct": 24
+    },
+    "staple_crops": ["Urban Leafy Greens","Vegetables","Rice Supply Hub"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Urban Leafy Greens and Vegetables are growing close to normal compared to the past 5 years (+2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "NCR, Second District": {
+    "rainfall_pct_normal": 112,
+    "rainfall_mm_latest": 139.3,
+    "normal_mm_latest": 124.5,
+    "ndvi_anomaly": 0.037,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [87, 138, 306, 70, 36, 51, 56, 64, 130, 99, 57, 112],
+    "elnino_comparison": {
+      "y2015_16_pct": 82,
+      "y2015_16_driest_pct": 0,
+      "y2023_24_pct": 95,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Urban Leafy Greens","Vegetables","Rice Supply Hub"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Urban Leafy Greens and Vegetables are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "NCR, Third District": {
+    "rainfall_pct_normal": 117,
+    "rainfall_mm_latest": 116,
+    "normal_mm_latest": 99,
+    "ndvi_anomaly": 0.027,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [79, 127, 276, 57, 34, 49, 69, 65, 142, 88, 56, 117],
+    "elnino_comparison": {
+      "y2015_16_pct": 96,
+      "y2015_16_driest_pct": 0,
+      "y2023_24_pct": 83,
+      "y2023_24_driest_pct": 26
+    },
+    "staple_crops": ["Urban Leafy Greens","Vegetables","Rice Supply Hub"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Urban Leafy Greens and Vegetables are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Negros Occidental": {
+    "rainfall_pct_normal": 56,
+    "rainfall_mm_latest": 132.3,
+    "normal_mm_latest": 234.6,
+    "ndvi_anomaly": -0.022,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [136, 167, 347, 66, 51, 107, 71, 99, 80, 63, 116, 56],
+    "elnino_comparison": {
+      "y2015_16_pct": 61,
+      "y2015_16_driest_pct": 7,
+      "y2023_24_pct": 61,
+      "y2023_24_driest_pct": 22
+    },
+    "staple_crops": ["Sugarcane","Rice (Palay)","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -10,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Sugarcane and Rice (Palay) are getting less water than usual compared to the past 5 years (about 10% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Negros Oriental": {
+    "rainfall_pct_normal": 51,
+    "rainfall_mm_latest": 86.4,
+    "normal_mm_latest": 170.1,
+    "ndvi_anomaly": -0.026,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [70, 80, 189, 85, 39, 51, 77, 133, 31, 115, 145, 51],
+    "elnino_comparison": {
+      "y2015_16_pct": 55,
+      "y2015_16_driest_pct": 6,
+      "y2023_24_pct": 57,
+      "y2023_24_driest_pct": 20
+    },
+    "staple_crops": ["Sugarcane","Corn","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -13,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Sugarcane and Corn are getting less water than usual compared to the past 5 years (about 13% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Northern Samar": {
+    "rainfall_pct_normal": 87,
+    "rainfall_mm_latest": 158.7,
+    "normal_mm_latest": 182.9,
+    "ndvi_anomaly": 0.001,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [112, 173, 220, 46, 39, 48, 83, 91, 27, 95, 114, 87],
+    "elnino_comparison": {
+      "y2015_16_pct": 49,
+      "y2015_16_driest_pct": 21,
+      "y2023_24_pct": 67,
+      "y2023_24_driest_pct": 28
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Abaca"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Nueva Ecija": {
+    "rainfall_pct_normal": 29,
+    "rainfall_mm_latest": 28.7,
+    "normal_mm_latest": 97.4,
+    "ndvi_anomaly": -0.04,
+    "dam_name": "Pantabangan",
+    "dam_level_pct": 36,
+    "rainfall_12mo": [99, 76, 90, 49, 25, 40, 66, 66, 165, 134, 27, 29],
+    "elnino_comparison": {
+      "y2015_16_pct": 106,
+      "y2015_16_driest_pct": 1,
+      "y2023_24_pct": 64,
+      "y2023_24_driest_pct": 11
+    },
+    "staple_crops": ["Rice (Palay)","Onion","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -18,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Onion are facing dry soil and heat compared to the past 5 years. Farms could lose about 18% of their harvest if dry weather keeps up."
+    }
+  },
+  "Nueva Vizcaya": {
+    "rainfall_pct_normal": 59,
+    "rainfall_mm_latest": 112.8,
+    "normal_mm_latest": 191.8,
+    "ndvi_anomaly": -0.051,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [67, 52, 95, 61, 54, 74, 61, 48, 100, 91, 33, 59],
+    "elnino_comparison": {
+      "y2015_16_pct": 92,
+      "y2015_16_driest_pct": 21,
+      "y2023_24_pct": 68,
+      "y2023_24_driest_pct": 29
+    },
+    "staple_crops": ["Rice (Palay)","Citrus","Highland Vegetables"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -12,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Citrus are getting less water than usual compared to the past 5 years (about 12% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Occidental Mindoro": {
+    "rainfall_pct_normal": 23,
+    "rainfall_mm_latest": 28.2,
+    "normal_mm_latest": 123.7,
+    "ndvi_anomaly": -0.082,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [46, 134, 133, 17, 31, 63, 92, 71, 165, 75, 46, 23],
+    "elnino_comparison": {
+      "y2015_16_pct": 74,
+      "y2015_16_driest_pct": 9,
+      "y2023_24_pct": 43,
+      "y2023_24_driest_pct": 11
+    },
+    "staple_crops": ["Rice (Palay)","Onion","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -28,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Onion are facing dry soil and heat compared to the past 5 years. Farms could lose about 28% of their harvest if dry weather keeps up."
+    }
+  },
+  "Oriental Mindoro": {
+    "rainfall_pct_normal": 67,
+    "rainfall_mm_latest": 281,
+    "normal_mm_latest": 420,
+    "ndvi_anomaly": -0.015,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [63, 89, 147, 43, 23, 59, 85, 57, 103, 64, 93, 67],
+    "elnino_comparison": {
+      "y2015_16_pct": 53,
+      "y2015_16_driest_pct": 31,
+      "y2023_24_pct": 100,
+      "y2023_24_driest_pct": 43
+    },
+    "staple_crops": ["Rice (Palay)","Banana (Saba)","Calamansi"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -6,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Banana (Saba) are getting less water than usual compared to the past 5 years (about 6% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Palawan": {
+    "rainfall_pct_normal": 37,
+    "rainfall_mm_latest": 84.3,
+    "normal_mm_latest": 226,
+    "ndvi_anomaly": -0.047,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [37, 145, 91, 87, 60, 88, 77, 72, 38, 57, 80, 37],
+    "elnino_comparison": {
+      "y2015_16_pct": 54,
+      "y2015_16_driest_pct": 8,
+      "y2023_24_pct": 50,
+      "y2023_24_driest_pct": 28
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Cashew"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -20,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Coconut are facing dry soil and heat compared to the past 5 years. Farms could lose about 20% of their harvest if dry weather keeps up."
+    }
+  },
+  "Pampanga": {
+    "rainfall_pct_normal": 51,
+    "rainfall_mm_latest": 66.7,
+    "normal_mm_latest": 131.2,
+    "ndvi_anomaly": -0.036,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [53, 32, 52, 20, 43, 55, 77, 72, 257, 113, 55, 51],
+    "elnino_comparison": {
+      "y2015_16_pct": 68,
+      "y2015_16_driest_pct": 1,
+      "y2023_24_pct": 53,
+      "y2023_24_driest_pct": 5
+    },
+    "staple_crops": ["Rice (Palay)","Sugarcane","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -12,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Sugarcane are getting less water than usual compared to the past 5 years (about 12% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Pangasinan": {
+    "rainfall_pct_normal": 2,
+    "rainfall_mm_latest": 7.8,
+    "normal_mm_latest": 333.9,
+    "ndvi_anomaly": -0.113,
+    "dam_name": "San Roque",
+    "dam_level_pct": 44,
+    "rainfall_12mo": [6, 7, 4, 9, 20, 16, 40, 82, 370, 118, 15, 2],
+    "elnino_comparison": {
+      "y2015_16_pct": 27,
+      "y2015_16_driest_pct": 0,
+      "y2023_24_pct": 17,
+      "y2023_24_driest_pct": 2
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Mango"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -31,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Corn are facing dry soil and heat compared to the past 5 years. Farms could lose about 31% of their harvest if dry weather keeps up."
+    }
+  },
+  "Quezon": {
+    "rainfall_pct_normal": 74,
+    "rainfall_mm_latest": 204.4,
+    "normal_mm_latest": 277.3,
+    "ndvi_anomaly": -0.014,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [92, 74, 50, 33, 12, 21, 43, 61, 92, 77, 87, 74],
+    "elnino_comparison": {
+      "y2015_16_pct": 65,
+      "y2015_16_driest_pct": 15,
+      "y2023_24_pct": 58,
+      "y2023_24_driest_pct": 14
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Quirino": {
+    "rainfall_pct_normal": 98,
+    "rainfall_mm_latest": 276.6,
+    "normal_mm_latest": 281.6,
+    "ndvi_anomaly": 0.001,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [179, 261, 169, 129, 21, 47, 46, 38, 53, 103, 52, 98],
+    "elnino_comparison": {
+      "y2015_16_pct": 89,
+      "y2015_16_driest_pct": 24,
+      "y2023_24_pct": 95,
+      "y2023_24_driest_pct": 17
+    },
+    "staple_crops": ["Corn","Banana","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 0,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Corn and Banana are growing close to normal compared to the past 5 years (+0% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Rizal": {
+    "rainfall_pct_normal": 72,
+    "rainfall_mm_latest": 68.9,
+    "normal_mm_latest": 96.2,
+    "ndvi_anomaly": -0.003,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [47, 78, 223, 64, 44, 85, 72, 78, 181, 126, 53, 72],
+    "elnino_comparison": {
+      "y2015_16_pct": 153,
+      "y2015_16_driest_pct": 12,
+      "y2023_24_pct": 87,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Rice (Palay)","Vegetables","Mango"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Vegetables are growing close to normal compared to the past 5 years (-1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Romblon": {
+    "rainfall_pct_normal": 77,
+    "rainfall_mm_latest": 69.7,
+    "normal_mm_latest": 90.9,
+    "ndvi_anomaly": 0.001,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [63, 203, 593, 96, 119, 75, 106, 75, 68, 71, 121, 77],
+    "elnino_comparison": {
+      "y2015_16_pct": 118,
+      "y2015_16_driest_pct": 74,
+      "y2023_24_pct": 107,
+      "y2023_24_driest_pct": 42
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 0,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (+0% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Samar": {
+    "rainfall_pct_normal": 69,
+    "rainfall_mm_latest": 85.3,
+    "normal_mm_latest": 124.5,
+    "ndvi_anomaly": -0.028,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [129, 754, 677, 125, 108, 53, 52, 59, 12, 50, 82, 69],
+    "elnino_comparison": {
+      "y2015_16_pct": 68,
+      "y2015_16_driest_pct": 39,
+      "y2023_24_pct": 77,
+      "y2023_24_driest_pct": 29
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -7,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rice (Palay) and Coconut are getting less water than usual compared to the past 5 years (about 7% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Sarangani": {
+    "rainfall_pct_normal": 75,
+    "rainfall_mm_latest": 158.4,
+    "normal_mm_latest": 212.4,
+    "ndvi_anomaly": -0.018,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [107, 26, 92, 48, 25, 84, 40, 86, 15, 43, 51, 75],
+    "elnino_comparison": {
+      "y2015_16_pct": 64,
+      "y2015_16_driest_pct": 18,
+      "y2023_24_pct": 56,
+      "y2023_24_driest_pct": 26
+    },
+    "staple_crops": ["Coconut","Corn","Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Corn are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Siquijor": {
+    "rainfall_pct_normal": 62,
+    "rainfall_mm_latest": 133.6,
+    "normal_mm_latest": 216,
+    "ndvi_anomaly": -0.002,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [112, 54, 234, 84, 95, 122, 80, 113, 17, 96, 152, 62],
+    "elnino_comparison": {
+      "y2015_16_pct": 40,
+      "y2015_16_driest_pct": 3,
+      "y2023_24_pct": 64,
+      "y2023_24_driest_pct": 30
+    },
+    "staple_crops": ["Corn","Coconut","Cassava"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -7,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Corn and Coconut are getting less water than usual compared to the past 5 years (about 7% lower harvest expected), especially on farms without irrigation."
+    }
+  },
+  "Sorsogon": {
+    "rainfall_pct_normal": 38,
+    "rainfall_mm_latest": 89,
+    "normal_mm_latest": 236.5,
+    "ndvi_anomaly": -0.054,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [49, 94, 105, 18, 27, 41, 62, 86, 86, 69, 85, 38],
+    "elnino_comparison": {
+      "y2015_16_pct": 80,
+      "y2015_16_driest_pct": 50,
+      "y2023_24_pct": 40,
+      "y2023_24_driest_pct": 17
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Pili Nut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -21,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Coconut and Rice (Palay) are facing dry soil and heat compared to the past 5 years. Farms could lose about 21% of their harvest if dry weather keeps up."
+    }
+  },
+  "South Cotabato": {
+    "rainfall_pct_normal": 87,
+    "rainfall_mm_latest": 166.5,
+    "normal_mm_latest": 191.1,
+    "ndvi_anomaly": 0.008,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [97, 21, 105, 30, 46, 112, 51, 134, 19, 39, 83, 87],
+    "elnino_comparison": {
+      "y2015_16_pct": 80,
+      "y2015_16_driest_pct": 22,
+      "y2023_24_pct": 65,
+      "y2023_24_driest_pct": 19
+    },
+    "staple_crops": ["Yellow Corn","Pineapple","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 1,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Yellow Corn and Pineapple are growing close to normal compared to the past 5 years (+1% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Southern Leyte": {
+    "rainfall_pct_normal": 90,
+    "rainfall_mm_latest": 194.6,
+    "normal_mm_latest": 216,
+    "ndvi_anomaly": -0.004,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [85, 94, 171, 96, 51, 101, 81, 133, 30, 78, 104, 90],
+    "elnino_comparison": {
+      "y2015_16_pct": 49,
+      "y2015_16_driest_pct": 10,
+      "y2023_24_pct": 68,
+      "y2023_24_driest_pct": 45
+    },
+    "staple_crops": ["Coconut","Abaca","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Abaca are growing close to normal compared to the past 5 years (-2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Sultan Kudarat": {
+    "rainfall_pct_normal": 95,
+    "rainfall_mm_latest": 190.2,
+    "normal_mm_latest": 200.9,
+    "ndvi_anomaly": 0.031,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [151, 70, 125, 63, 55, 164, 101, 146, 37, 79, 119, 95],
+    "elnino_comparison": {
+      "y2015_16_pct": 65,
+      "y2015_16_driest_pct": 24,
+      "y2023_24_pct": 76,
+      "y2023_24_driest_pct": 25
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Coffee"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Corn are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Sulu": {
+    "rainfall_pct_normal": 107,
+    "rainfall_mm_latest": 132.3,
+    "normal_mm_latest": 124.2,
+    "ndvi_anomaly": 0.019,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [108, 78, 187, 92, 74, 168, 73, 107, 15, 66, 85, 107],
+    "elnino_comparison": {
+      "y2015_16_pct": 41,
+      "y2015_16_driest_pct": 10,
+      "y2023_24_pct": 72,
+      "y2023_24_driest_pct": 21
+    },
+    "staple_crops": ["Coconut","Cassava","Coffee"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Cassava are growing close to normal compared to the past 5 years (+2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Surigao del Norte": {
+    "rainfall_pct_normal": 91,
+    "rainfall_mm_latest": 222.8,
+    "normal_mm_latest": 245,
+    "ndvi_anomaly": 0.008,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [104, 79, 208, 139, 78, 125, 89, 136, 32, 121, 118, 91],
+    "elnino_comparison": {
+      "y2015_16_pct": 37,
+      "y2015_16_driest_pct": 13,
+      "y2023_24_pct": 83,
+      "y2023_24_driest_pct": 37
+    },
+    "staple_crops": ["Coconut","Rice (Palay)","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 0,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Rice (Palay) are growing close to normal compared to the past 5 years (+0% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Surigao del Sur": {
+    "rainfall_pct_normal": 124,
+    "rainfall_mm_latest": 329.3,
+    "normal_mm_latest": 265.8,
+    "ndvi_anomaly": 0.031,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [58, 50, 212, 75, 54, 101, 65, 137, 26, 85, 102, 124],
+    "elnino_comparison": {
+      "y2015_16_pct": 69,
+      "y2015_16_driest_pct": 27,
+      "y2023_24_pct": 86,
+      "y2023_24_driest_pct": 37
+    },
+    "staple_crops": ["Rice (Palay)","Coconut","Abaca"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 3,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Coconut are growing close to normal compared to the past 5 years (+3% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Tarlac": {
+    "rainfall_pct_normal": 38,
+    "rainfall_mm_latest": 42.1,
+    "normal_mm_latest": 109.6,
+    "ndvi_anomaly": -0.038,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [79, 126, 118, 65, 31, 56, 84, 69, 195, 135, 55, 38],
+    "elnino_comparison": {
+      "y2015_16_pct": 108,
+      "y2015_16_driest_pct": 4,
+      "y2023_24_pct": 106,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Rice (Palay)","Sugarcane","Corn"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -20,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Rice (Palay) and Sugarcane are facing dry soil and heat compared to the past 5 years. Farms could lose about 20% of their harvest if dry weather keeps up."
+    }
+  },
+  "Tawi-Tawi": {
+    "rainfall_pct_normal": 79,
+    "rainfall_mm_latest": 157.2,
+    "normal_mm_latest": 198.1,
+    "ndvi_anomaly": -0.023,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [98, 55, 154, 91, 55, 73, 69, 96, 36, 56, 81, 79],
+    "elnino_comparison": {
+      "y2015_16_pct": 32,
+      "y2015_16_driest_pct": 13,
+      "y2023_24_pct": 73,
+      "y2023_24_driest_pct": 33
+    },
+    "staple_crops": ["Cassava","Coconut","Seaweed \u0026 Banana"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 2,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Cassava and Coconut are growing close to normal compared to the past 5 years (+2% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Zambales": {
+    "rainfall_pct_normal": 36,
+    "rainfall_mm_latest": 30.9,
+    "normal_mm_latest": 86,
+    "ndvi_anomaly": -0.02,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [57, 106, 90, 88, 52, 40, 71, 63, 238, 179, 35, 36],
+    "elnino_comparison": {
+      "y2015_16_pct": 124,
+      "y2015_16_driest_pct": 9,
+      "y2023_24_pct": 64,
+      "y2023_24_driest_pct": 13
+    },
+    "staple_crops": ["Mango","Rice (Palay)","Root Crops"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -18,
+      "damage_outlook": "High crop damage risk",
+      "assessment": "Mango and Rice (Palay) are facing dry soil and heat compared to the past 5 years. Farms could lose about 18% of their harvest if dry weather keeps up."
+    }
+  },
+  "Zamboanga del Norte": {
+    "rainfall_pct_normal": 79,
+    "rainfall_mm_latest": 241.9,
+    "normal_mm_latest": 307.2,
+    "ndvi_anomaly": -0.001,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [116, 62, 104, 49, 76, 123, 78, 98, 29, 79, 114, 79],
+    "elnino_comparison": {
+      "y2015_16_pct": 62,
+      "y2015_16_driest_pct": 6,
+      "y2023_24_pct": 67,
+      "y2023_24_driest_pct": 42
+    },
+    "staple_crops": ["Coconut","Corn","Rice (Palay)"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Coconut and Corn are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Zamboanga del Sur": {
+    "rainfall_pct_normal": 72,
+    "rainfall_mm_latest": 180,
+    "normal_mm_latest": 249.5,
+    "ndvi_anomaly": 0,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [118, 99, 163, 40, 50, 94, 68, 113, 30, 66, 102, 72],
+    "elnino_comparison": {
+      "y2015_16_pct": 66,
+      "y2015_16_driest_pct": 15,
+      "y2023_24_pct": 80,
+      "y2023_24_driest_pct": 30
+    },
+    "staple_crops": ["Rice (Palay)","Corn","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": 4,
+      "damage_outlook": "Normal harvest outlook",
+      "assessment": "Rice (Palay) and Corn are growing close to normal compared to the past 5 years (+4% expected harvest) because recent rain has been enough."
+    }
+  },
+  "Zamboanga Sibugay": {
+    "rainfall_pct_normal": 64,
+    "rainfall_mm_latest": 135,
+    "normal_mm_latest": 212.1,
+    "ndvi_anomaly": -0.029,
+    "dam_name": null,
+    "dam_level_pct": null,
+    "rainfall_12mo": [56, 28, 89, 43, 49, 92, 76, 128, 39, 90, 76, 64],
+    "elnino_comparison": {
+      "y2015_16_pct": 70,
+      "y2015_16_driest_pct": 18,
+      "y2023_24_pct": 51,
+      "y2023_24_driest_pct": 29
+    },
+    "staple_crops": ["Rubber","Rice (Palay)","Coconut"],
+    "crop_performance": {
+      "yield_vs_5yr_pct": -8,
+      "damage_outlook": "Medium dry-weather risk",
+      "assessment": "Rubber and Rice (Palay) are getting less water than usual compared to the past 5 years (about 8% lower harvest expected), especially on farms without irrigation."
+    }
+  }
+}
