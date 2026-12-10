@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Niño Agri-Water Stress Monitor — Philippines</title>
+  <link
+    rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><circle cx='32' cy='32' r='30' fill='%23dc2626'/><path d='M32 14c8 10 12 18 12 24a12 12 0 1 1-24 0c0-6 4-14 12-24z' fill='%23fef3c7'/></svg>"
+  />
+
+  <!-- Pinned Leaflet 1.9.4 CSS -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+    crossorigin=""
+    onerror="window.__ASSET_ERRORS__ = window.__ASSET_ERRORS__ || []; window.__ASSET_ERRORS__.push('The map styles (Leaflet 1.9.4) could not load. Check your internet connection and refresh.');"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Top Advisory Banner (text loaded from config.js) -->
+    <div id="advisory-banner" class="advisory-banner" role="status" aria-live="polite">
+      <span class="advisory-dot" aria-hidden="true"></span>
+      <span id="advisory-text">Loading weather update…</span>
+      <a
+        class="banner-source-link"
+        href="https://www.pagasa.dost.gov.ph/climate/el-nino-la-nina/advisories"
+        target="_blank"
+        rel="noopener noreferrer"
+      >PAGASA Advisories &#8599;</a>
+      <button
+        type="button"
+        class="help-toggle help-toggle-light"
+        data-help-target="help-elnino"
+        aria-expanded="false"
+      >What's this?</button>
+    </div>
+    <div id="help-elnino" class="help-drawer" hidden>
+      <strong>What is El Niño?</strong> El Niño is a natural ocean warming pattern in the Pacific. In the Philippines, it often brings hotter days and much less rain for several months, which can dry out soil and hurt farm crops.
+    </div>
+
+    <!-- App Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <div class="title-row">
+          <h1>El Niño Agri-Water Stress Monitor</h1>
+          <span id="sample-badge" class="sample-badge" hidden>SAMPLE DATA</span>
+        </div>
+        <p class="subtitle">How dry weather is affecting rain, plant health, and main crops in each Philippine province</p>
+      </div>
+
+      <div class="header-controls">
+        <button id="score-guide-btn" class="guide-btn" type="button" title="See how the stress score is calculated and what it means">
+          How score works
+        </button>
+        <button id="locate-btn" class="locate-btn" type="button" title="Find and open your province">
+          <span aria-hidden="true">&#9678;</span>
+          <span>Use my location</span>
+        </button>
+
+        <label for="province-select" class="sr-only">Pick a province</label>
+        <select id="province-select" class="province-select" aria-label="Pick a province">
+          <option value="">Pick a province…</option>
+        </select>
+      </div>
+    </header>
+
+    <!-- Geolocation status feedback -->
+    <div id="locate-status" class="locate-status" role="status" aria-live="polite" hidden></div>
+
+    <!-- Primary View Tabs -->
+    <nav class="tab-bar" role="tablist" aria-label="App views">
+      <button
+        id="tab-btn-map"
+        class="tab-btn is-active"
+        type="button"
+        role="tab"
+        aria-selected="true"
+        aria-controls="map-view"
+        data-tab="map"
+      >Stress Map &amp; Crops</button>
+      <button
+        id="tab-btn-news"
+        class="tab-btn"
+        type="button"
+        role="tab"
+        aria-selected="false"
+        aria-controls="news-view"
+        data-tab="news"
+      >El Niño &amp; Farm News</button>
+    </nav>
+
+    <!-- Error Message Banner (shown if libraries or data fail to load) -->
+    <section id="error-banner" class="error-banner" role="alert" hidden>
+      <h2>Oops — some parts of this page could not load</h2>
+      <ul id="error-list"></ul>
+      <p class="error-hint">
+        Try refreshing the page while connected to the internet, or make sure the
+        <code>data</code> folder is right next to <code>index.html</code>.
+      </p>
+    </section>
+
+    <!-- Main Map + Province Details Workspace -->
+    <main id="map-view" class="main-layout" role="tabpanel" aria-labelledby="tab-btn-map">
+      <div class="map-stage">
+        <div id="map" class="map-canvas" aria-label="Philippines provincial stress map"></div>
+
+        <div id="map-empty-state" class="map-empty-state" hidden>
+          <h3>Map could not be shown</h3>
+          <p id="map-empty-msg">Please check the message above and try refreshing the page.</p>
+        </div>
+
+        <div id="map-hint" class="map-hint">
+          Tap any province on the map to see its farm and water report
+        </div>
+
+        <div id="summary-strip" class="summary-strip" aria-label="National summary" hidden>
+          <span class="sum-pill sum-high"><strong id="count-high">0</strong> High</span>
+          <span class="sum-pill sum-mod"><strong id="count-mod">0</strong> Medium</span>
+          <span class="sum-pill sum-low"><strong id="count-low">0</strong> Low</span>
+        </div>
+
+        <!-- Choropleth Legend -->
+        <div id="legend" class="map-legend" aria-label="Stress score legend">
+          <div class="legend-title">Farm Stress Score (0–100)</div>
+          <div class="legend-item">
+            <span class="legend-swatch swatch-low"></span>
+            <span>Low (0–33)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch swatch-mod"></span>
+            <span>Medium (34–66)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch swatch-high"></span>
+            <span>High (67–100)</span>
+          </div>
+          <div class="legend-item">
+            <span class="legend-swatch swatch-nodata"></span>
+            <span>No data yet</span>
+          </div>
+          <div class="legend-par-row">
+            <label class="par-toggle-label">
+              <input id="toggle-par" type="checkbox" checked />
+              <span class="legend-par-line" aria-hidden="true"></span>
+              <span>PAR boundary</span>
+            </label>
+            <button id="fit-par-btn" type="button" class="par-fit-btn" title="Zoom out to see the full Philippine Area of Responsibility">Fit</button>
+          </div>
+          <div class="legend-source">
+            Map: <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener noreferrer">geoBoundaries &#8599;</a> &middot;
+            <a href="https://pagasa.dost.gov.ph/learning-tools/philippine-area-of-responsibility" target="_blank" rel="noopener noreferrer">PAR (PAGASA) &#8599;</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Province Detail Side Panel (Desktop) / Bottom Sheet (Mobile) -->
+      <aside
+        id="province-panel"
+        class="province-panel"
+        aria-label="Province farm and water report"
+        aria-hidden="true"
+      >
+        <div class="sheet-handle" aria-hidden="true"></div>
+
+        <div class="panel-header">
+          <div>
+            <p class="panel-eyebrow">Province Report</p>
+            <h2 id="panel-province-name">Pick a province</h2>
+          </div>
+          <button
+            id="panel-close"
+            class="panel-close"
+            type="button"
+            aria-label="Close province report"
+            title="Close"
+          >&times;</button>
+        </div>
+
+        <div class="panel-body">
+          <!-- Empty state shown when a province has missing data -->
+          <div id="panel-nodata-notice" class="nodata-notice" hidden>
+            <strong>No data yet for this province</strong>
+            <p id="panel-nodata-msg">
+              We do not have rain or crop health numbers for this province yet, so it is colored gray on the map.
+            </p>
+          </div>
+
+          <div class="score-hero">
+            <div class="score-left">
+              <div class="score-value-wrap">
+                <span id="panel-score" class="score-number">--</span>
+                <span id="panel-score-scale" class="score-scale">/ 100</span>
+              </div>
+              <button
+                type="button"
+                class="help-toggle"
+                data-help-target="help-score"
+                aria-expanded="false"
+              >What's this?</button>
+            </div>
+            <span id="panel-label" class="stress-badge badge-nodata">No data</span>
+          </div>
+          <div id="help-score" class="help-box" hidden>
+            <strong>What is the Stress Score?</strong> It is a 0 to 100 rating of how hard dry weather is hitting farms (higher = worse stress). It mixes recent rain (60%) and plant greenness (40%).
+          </div>
+
+          <div class="driver-box">
+            <div class="driver-title">Main Reason &amp; What This Score Means</div>
+            <p id="panel-driver" class="driver-text">Tap any province on the map to see its report.</p>
+            <p id="panel-interpretation" class="interp-text" hidden></p>
+          </div>
+
+          <div class="metrics-grid">
+            <div class="metric-card">
+              <div class="metric-card-top">
+                <div class="metric-label">Recent Rain (<span id="latest-month-tag">Latest</span>)</div>
+                <button
+                  type="button"
+                  class="help-toggle"
+                  data-help-target="help-rain"
+                  aria-expanded="false"
+                >What's this?</button>
+              </div>
+              <div id="metric-rainfall-val" class="metric-value">--</div>
+              <div id="metric-rainfall-normal" class="normal-highlight" hidden>Normal: 100%</div>
+              <div id="metric-rainfall-desc" class="metric-desc">--</div>
+              <div id="help-rain" class="help-box help-box-inline" hidden>
+                <strong>What does "normal" mean?</strong> For rain, <strong>normal (100%)</strong> is the 10-year average rainfall (<strong>2011–2020</strong>) for that exact province and calendar month. Comparing November only to past Novembers keeps wet and dry seasons fair. For example, 50% means only half the usual rain for that month fell.
+              </div>
+              <div class="source-ref-row">
+                Source: <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Open-Meteo ERA5 &#8599;</a> &middot; Official PH updates: <a href="https://www.pagasa.dost.gov.ph/climate/el-nino-la-nina/advisories" target="_blank" rel="noopener noreferrer">DOST-PAGASA &#8599;</a>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-card-top">
+                <div class="metric-label">Plant Greenness (from Satellites)</div>
+                <button
+                  type="button"
+                  class="help-toggle"
+                  data-help-target="help-ndvi"
+                  aria-expanded="false"
+                >What's this?</button>
+              </div>
+              <div id="metric-crop-val" class="metric-value">--</div>
+              <div id="metric-crop-normal" class="normal-highlight" hidden>Normal: 0.000 NDVI (usual seasonal greenness)</div>
+              <div id="metric-crop-desc" class="metric-desc">--</div>
+              <div id="help-ndvi" class="help-box help-box-inline" hidden>
+                <strong>What is NDVI (Plant Greenness)?</strong> Satellites in space measure how green plants look compared to a normal year (the multi-year average for that same province and season). Healthy, watered crops look bright green (<strong>0.00 or higher</strong>). Dry, thirsty crops turn yellow or brown (negative numbers like <strong>-0.08</strong>).
+              </div>
+              <div class="source-ref-row">
+                Sample estimate &middot; Satellite reference: <a href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1" target="_blank" rel="noopener noreferrer">NASA MODIS NDVI (Earth Engine) &#8599;</a>
+              </div>
+            </div>
+
+            <div class="metric-card">
+              <div class="metric-card-top">
+                <div class="metric-label">Provincial Staple Crops &amp; Harvest Risk</div>
+                <span id="crop-outlook-badge" class="outlook-pill">--</span>
+              </div>
+              <div id="crop-tags" class="crop-tags"></div>
+              <div id="crop-yield-val" class="metric-value">--</div>
+              <div id="crop-yield-normal" class="normal-highlight" hidden>Normal: 0% change (2021–2025 avg harvest)</div>
+              <div id="crop-damage-desc" class="metric-desc">--</div>
+              <button
+                type="button"
+                class="help-toggle help-toggle-spaced"
+                data-help-target="help-baseline"
+                aria-expanded="false"
+              >What's "past 5 years" mean?</button>
+              <div id="help-baseline" class="help-box help-box-inline" hidden>
+                <strong>What is the 5-year baseline?</strong> We compare this year's expected crop harvest to a normal harvest from the past 5 years (2021–2025) to estimate possible farm losses.
+              </div>
+              <div class="source-ref-row">
+                Sample risk estimate &middot; Reference: <a href="https://www.da.gov.ph/" target="_blank" rel="noopener noreferrer">Dept. of Agriculture &#8599;</a> &middot; <a href="https://www.philrice.gov.ph/" target="_blank" rel="noopener noreferrer">DA-PhilRice &#8599;</a>
+              </div>
+            </div>
+
+            <div class="metric-card metric-card-muted">
+              <div class="metric-label">Big Dams Nearby (Info Only — Not in Score)</div>
+              <div id="metric-dam-val" class="metric-value">--</div>
+              <div id="metric-dam-normal" class="normal-highlight" hidden>Normal target: 70–100% full</div>
+              <div id="metric-dam-desc" class="metric-desc">--</div>
+              <div class="source-ref-row">
+                Sample level &middot; Verify live dam levels: <a href="https://www.pagasa.dost.gov.ph/flood" target="_blank" rel="noopener noreferrer">DOST-PAGASA Dam Monitoring &#8599;</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Crop-specific tips by planting season -->
+          <div class="section-card">
+            <div class="section-header-row">
+              <div class="tips-title-wrap">
+                <h3>Farming Tips for This Province's Crops</h3>
+                <button
+                  type="button"
+                  class="help-toggle"
+                  data-help-target="help-tips"
+                  aria-expanded="false"
+                >How are these chosen?</button>
+              </div>
+              <div class="season-toggle" role="group" aria-label="Planting season">
+                <button type="button" class="season-btn is-active" data-season="dry">Dry (Dec–May)</button>
+                <button type="button" class="season-btn" data-season="wet">Wet (Jun–Nov)</button>
+              </div>
+            </div>
+            <p id="tips-subtitle" class="tips-subtitle">Tailored to this province's staple crops and current stress level.</p>
+            <div id="help-tips" class="help-box help-box-spaced" hidden>
+              <strong>How these tips are picked:</strong> Each bullet matches one of <strong>this province's exact staple crops</strong>, then changes based on (1) the <strong>season button</strong> you pick (Dry Dec–May vs. Wet Jun–Nov) and (2) the province's <strong>stress score</strong> (scores 34+ add extra drought-saving and local agriculture office support steps).
+            </div>
+            <ul id="crop-tips-list" class="tips-list"></ul>
+            <div class="source-ref-row">
+              Crop guidance reference: <a href="https://www.da.gov.ph/" target="_blank" rel="noopener noreferrer">Dept. of Agriculture (DA) &#8599;</a> &middot; <a href="https://www.philrice.gov.ph/" target="_blank" rel="noopener noreferrer">DA-PhilRice &#8599;</a>
+            </div>
+          </div>
+
+          <!-- Past El Niño Comparison -->
+          <div class="section-card">
+            <div class="section-header-row">
+              <h3>Compared to Past El Niño Years</h3>
+              <span class="normal-pill-inline">Normal rain = 100%</span>
+            </div>
+            <div id="elnino-compare" class="compare-bars"></div>
+            <p id="elnino-verdict" class="compare-verdict"></p>
+            <div class="source-ref-row">
+              Source: <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Open-Meteo ERA5 (2015–16 &amp; 2023–24 vs. 2011–20 normal) &#8599;</a>
+            </div>
+          </div>
+
+          <!-- 12-Month Rainfall Bar Chart -->
+          <div class="chart-card">
+            <div class="chart-header">
+              <h3>Past 12 Months of Rain (% of Normal)</h3>
+              <span class="normal-pill-inline">Dashed line = 100% Normal (2011–2020 avg)</span>
+            </div>
+            <div id="chart-container" class="chart-container">
+              <canvas id="rainfall-chart"></canvas>
+            </div>
+            <p id="chart-fallback" class="chart-fallback" hidden></p>
+            <div class="source-ref-row">
+              Source: <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Open-Meteo ERA5 (Dec 2025–Nov 2026) &#8599;</a>
+            </div>
+          </div>
+
+          <!-- Show the Math + What-If Calculator -->
+          <details id="math-details" class="math-details">
+            <summary>How this score is calculated &amp; What-If calculator</summary>
+            <div class="math-content">
+              <div class="calc-steps">
+                <div class="calc-step-title">Step-by-step math (0 to 100 points)</div>
+                <p id="math-live-breakdown" class="math-breakdown">--</p>
+                <div class="math-formula-wrap">
+                  <div class="math-formula-label">Exact formula:</div>
+                  <div class="math-formula-box" aria-label="Score equals 60 times clamp of (100 minus Rain percent) over 60, 0 to 1, plus 40 times clamp of minus NDVI over 0.10, 0 to 1">
+                    <div class="math-line">
+                      <span class="math-var">Score</span>
+                      <span class="math-op">=</span>
+                      <span class="math-num">60</span>
+                      <span class="math-op">&times;</span>
+                      <span class="math-fn">clamp</span><span class="math-paren">(</span>
+                      <span class="math-frac">
+                        <span class="math-num-part">100 &minus; Rain%</span>
+                        <span class="math-den-part">60</span>
+                      </span>
+                      <span class="math-comma">, 0, 1</span><span class="math-paren">)</span>
+                      <span class="math-op">+</span>
+                      <span class="math-num">40</span>
+                      <span class="math-op">&times;</span>
+                      <span class="math-fn">clamp</span><span class="math-paren">(</span>
+                      <span class="math-frac">
+                        <span class="math-num-part">&minus;NDVI</span>
+                        <span class="math-den-part">0.10</span>
+                      </span>
+                      <span class="math-comma">, 0, 1</span><span class="math-paren">)</span>
+                    </div>
+                  </div>
+                </div>
+                <p class="math-fairness-note">
+                  <strong>Why the numbers 60, 40, and 0.10?</strong> Rain is in <code>%</code> and plant greenness (NDVI) is a small decimal, so each is first turned into a <strong>0 to 1 stress scale</strong> (using <code>clamp</code> to cap between 0 and 1):
+                  <code>(100 &minus; Rain%) / 60</code> reaches <code>1</code> at a 60% rain shortage (40% of normal rain or less), and <code>&minus;NDVI / 0.10</code> reaches <code>1</code> when crop greenness drops by <code>0.10</code>. Multiplying by <strong>60</strong> (rain) and <strong>40</strong> (greenness) gives a 0–100 score where rain weighs 60% and crop health confirms 40%.
+                </p>
+                <p class="math-fairness-note">
+                  <strong>Why dams are not in the score:</strong> Only a few provinces have major monitored dams, so counting dams would make the score unfair across the country.
+                </p>
+              </div>
+
+              <div class="tier-guide">
+                <div class="calc-step-title">What the score means</div>
+                <ul class="tier-list">
+                  <li><span class="tier-dot swatch-low"></span><strong>0–33 (Low Stress):</strong> Rain and plant health are near normal. Farms generally have enough water.</li>
+                  <li><span class="tier-dot swatch-mod"></span><strong>34–66 (Medium Stress):</strong> Noticeably drier than usual. Rainfed farms face early water shortage risk.</li>
+                  <li><span class="tier-dot swatch-high"></span><strong>67–100 (High Stress):</strong> Severe dry weather and stressed plants. High risk of lower crop harvests without water saving.</li>
+                </ul>
+              </div>
+
+              <div class="whatif-box">
+                <div class="whatif-header">
+                  <strong>Try Your Own Numbers (What-If)</strong>
+                  <button id="whatif-reset" type="button" class="whatif-reset">Reset</button>
+                </div>
+
+                <div class="whatif-inputs">
+                  <label class="whatif-field">
+                    <span>Rain (% of normal, 0–200)</span>
+                    <input id="whatif-rain" type="number" min="0" max="200" step="1" value="60" />
+                  </label>
+
+                  <label class="whatif-field">
+                    <span>Plant Greenness (NDVI, -0.20 to +0.10)</span>
+                    <input id="whatif-ndvi" type="number" min="-0.20" max="0.10" step="0.005" value="-0.05" />
+                  </label>
+                </div>
+
+                <p id="whatif-error" class="whatif-error" hidden></p>
+
+                <div class="whatif-result">
+                  <span>Test Stress Score:</span>
+                  <div class="whatif-score-wrap">
+                    <strong id="whatif-score">--</strong>
+                    <span id="whatif-badge" class="stress-badge badge-nodata">--</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </details>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Recent El Niño & Agriculture News Tab -->
+    <section
+      id="news-view"
+      class="news-view"
+      role="tabpanel"
+      aria-labelledby="tab-btn-news"
+      hidden
+    >
+      <div class="news-container">
+        <div class="news-header">
+          <div>
+            <h2>Recent El Niño &amp; Philippine Farm News</h2>
+            <p class="news-subtitle">
+              Verified advisories and farm updates connected to rainfall, dams, and staple crops across the Philippines.
+            </p>
+          </div>
+          <div class="news-filters" role="group" aria-label="Filter news by topic">
+            <button type="button" class="news-filter-btn is-active" data-news-filter="All">All</button>
+            <button type="button" class="news-filter-btn" data-news-filter="PAGASA Advisory">PAGASA Advisories</button>
+            <button type="button" class="news-filter-btn" data-news-filter="Crops & Farms">Crops &amp; Farms</button>
+            <button type="button" class="news-filter-btn" data-news-filter="Dams & Water">Dams &amp; Water</button>
+          </div>
+        </div>
+
+        <div id="news-grid" class="news-grid"></div>
+
+        <div class="sources-card">
+          <h3>Data &amp; Official Sources Used in This Project</h3>
+          <ul class="sources-list">
+            <li>
+              <strong>Recent &amp; Past Rainfall (Nov 2026, 2011–2020 baseline, 2015–16 &amp; 2023–24 El Niño):</strong>
+              <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Open-Meteo Historical Weather API (ERA5)</a>
+            </li>
+            <li>
+              <strong>El Niño Advisories &amp; Seasonal Climate Outlooks:</strong>
+              <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA Official Portal</a>
+            </li>
+            <li>
+              <strong>Provincial Map Boundaries (PHL ADM2):</strong>
+              <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener noreferrer">geoBoundaries (WMGeoLab / NAMRIA-PSA-OCHA)</a>
+            </li>
+            <li>
+              <strong>Philippine Crop &amp; Drought Mitigation Updates:</strong>
+              <a href="https://www.da.gov.ph/" target="_blank" rel="noopener noreferrer">Department of Agriculture (DA)</a> &amp;
+              <a href="https://pia.gov.ph/" target="_blank" rel="noopener noreferrer">Philippine Information Agency (PIA)</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="app-footer">
+      <span>Independent student project using public data. Not an official PAGASA/DOST product.</span>
+      <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">Visit PAGASA Website</a>
+    </footer>
+  </div>
+
+  <!-- Score Calculation & Interpretation Transparency Modal -->
+  <div
+    id="score-guide-modal"
+    class="guide-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="guide-modal-title"
+    hidden
+  >
+    <div class="guide-modal">
+      <div class="guide-modal-header">
+        <h2 id="guide-modal-title">How the Stress Score Works &amp; What It Means</h2>
+        <button id="guide-modal-close" class="panel-close" type="button" aria-label="Close guide">&times;</button>
+      </div>
+      <div class="guide-modal-body">
+        <p class="guide-intro">
+          Every province gets a score from <strong>0 to 100</strong> (higher means worse dry-weather stress on farms).
+          To keep things fair, every province is scored using the exact same two weather &amp; plant checks:
+        </p>
+
+        <div class="math-formula-wrap">
+          <div class="math-formula-label">Combined one-line formula:</div>
+          <div class="math-formula-box" aria-label="Score equals 60 times clamp of (100 minus Rain percent) over 60, 0 to 1, plus 40 times clamp of minus NDVI over 0.10, 0 to 1">
+            <div class="math-line">
+              <span class="math-var">Score</span>
+              <span class="math-op">=</span>
+              <span class="math-num">60</span>
+              <span class="math-op">&times;</span>
+              <span class="math-fn">clamp</span><span class="math-paren">(</span>
+              <span class="math-frac">
+                <span class="math-num-part">100 &minus; Rain%</span>
+                <span class="math-den-part">60</span>
+              </span>
+              <span class="math-comma">, 0, 1</span><span class="math-paren">)</span>
+              <span class="math-op">+</span>
+              <span class="math-num">40</span>
+              <span class="math-op">&times;</span>
+              <span class="math-fn">clamp</span><span class="math-paren">(</span>
+              <span class="math-frac">
+                <span class="math-num-part">&minus;NDVI</span>
+                <span class="math-den-part">0.10</span>
+              </span>
+              <span class="math-comma">, 0, 1</span><span class="math-paren">)</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="guide-cards">
+          <div class="guide-card">
+            <h3>1. Recent Rain Shortage (Up to 60 points)</h3>
+            <p>
+              We compare this month's rain to a normal year's rain (<code>% of normal</code>).
+              <strong>100% or more</strong> rain adds <strong>0 stress points</strong>.
+              If rain drops to <strong>40% of normal or lower</strong>, it gets the full <strong>60 points</strong>.
+            </p>
+          </div>
+
+          <div class="guide-card">
+            <h3>2. Plant Greenness from Satellites (Up to 40 points)</h3>
+            <p>
+              Satellites measure plant greenness (NDVI) compared to normal years.
+              <strong>0.00 or higher</strong> means healthy green crops (<strong>0 stress points</strong>).
+              If greenness drops to <strong>-0.10 or lower</strong>, crops look brown and stressed, adding the full <strong>40 points</strong>.
+            </p>
+          </div>
+        </div>
+
+        <div class="guide-derivation">
+          <h3>Where Does This Equation Come From? (Step-by-Step Derivation)</h3>
+          <ol class="guide-deriv-list">
+            <li>
+              <strong>Put rain and greenness on the same 0–1 scale:</strong> Rain is measured in <code>%</code> while plant greenness (NDVI) is a small decimal, so they cannot be added directly. Each term is converted into a <strong>0 to 1 stress index</strong> (<code>0</code> = no stress, <code>1</code> = maximum stress). <code>clamp(..., 0, 1)</code> ensures extra-wet months never score below <code>0</code> and extreme drought caps at <code>1</code>.
+            </li>
+            <li>
+              <strong>Rain shortage fraction <code>(100 &minus; Rain%) / 60</code>:</strong> <code>100%</code> is normal rain, so <code>100 &minus; Rain%</code> is the deficit. A <strong>60% rainfall deficit</strong> (<code>&le; 40%</code> of normal rain) represents severe dry conditions, so dividing by <code>60</code> scales a <code>0%</code> shortage to <code>0</code> and a <code>60%+</code> shortage to <code>1</code>.
+            </li>
+            <li>
+              <strong>Plant greenness fraction <code>&minus;NDVI / 0.10</code>:</strong> Normal seasonal greenness is <code>0.00</code>. Flipping the sign (<code>&minus;NDVI</code>) turns negative drops (browner crops) into positive stress, and dividing by <code>0.10</code> scales a severe <code>&minus;0.10</code> vegetation drop to <code>1</code>.
+            </li>
+            <li>
+              <strong>60 / 40 weights:</strong> Rainfall shortage receives <strong>60 points</strong> because rain loss is the primary trigger of farm water stress, while satellite greenness receives <strong>40 points</strong> to confirm whether crops on the ground are actually drying out (irrigated farms can stay green longer). Together: <code>60 + 40 = 100</code>.
+            </li>
+          </ol>
+        </div>
+
+        <div class="guide-fairness">
+          <strong>What does "Normal" mean?</strong>
+          <ul class="guide-normal-list">
+            <li><strong>Normal Rain (100%):</strong> Each province's 10-year average rainfall (<strong>2011–2020</strong>, Open-Meteo ERA5) for that exact calendar month — so dry months are compared to past dry months, and rainy months to past rainy months. <em>(Official agencies like PAGASA often use a 30-year 1991–2020 average.)</em></li>
+            <li><strong>Normal Plant Greenness (NDVI = 0.00):</strong> Typical multi-year greenness for that province and season. Negative values mean browner, drier plants.</li>
+            <li><strong>Normal Harvest (5-year baseline):</strong> Typical farm harvest over the past 5 years (<strong>2021–2025</strong>).</li>
+          </ul>
+        </div>
+
+        <div class="guide-fairness">
+          <strong>Why big dams are NOT part of the score:</strong> Most provinces in the Philippines do not have a major monitored dam. Leaving dams out makes sure every province is judged fairly on rain and crop health alone. (When a province does have a major dam, we still show its water level for extra info.)
+        </div>
+
+        <h3>What Each Score Range Means</h3>
+        <div class="guide-tiers">
+          <div class="guide-tier-row tier-low">
+            <span class="stress-badge badge-low">0–33 · Low Stress</span>
+            <p>Rain and plant greenness are close to normal. Most farms have enough water, and harvests should stay near normal.</p>
+          </div>
+          <div class="guide-tier-row tier-mod">
+            <span class="stress-badge badge-mod">34–66 · Medium Stress</span>
+            <p>Noticeably less rain than normal or early signs of dry leaves. Farms without irrigation may see smaller harvests unless water is conserved.</p>
+          </div>
+          <div class="guide-tier-row tier-high">
+            <span class="stress-badge badge-high">67–100 · High Stress</span>
+            <p>Severe dry conditions with big rain shortages and stressed crops. High risk of crop damage — water sharing, mulching, and drought support are strongly advised.</p>
+          </div>
+          <div class="guide-tier-row tier-nodata">
+            <span class="stress-badge badge-nodata">Gray · No Data Yet</span>
+            <p>Rain or satellite greenness records are missing for this province, so no score is calculated.</p>
+          </div>
+        </div>
+
+        <div class="source-ref-row">
+          Sources to verify: <a href="https://open-meteo.com/en/docs/historical-weather-api" target="_blank" rel="noopener noreferrer">Open-Meteo ERA5 &#8599;</a> &middot; <a href="https://www.pagasa.dost.gov.ph/" target="_blank" rel="noopener noreferrer">DOST-PAGASA &#8599;</a> &middot; <a href="https://developers.google.com/earth-engine/datasets/catalog/MODIS_061_MOD13Q1" target="_blank" rel="noopener noreferrer">MODIS NDVI (Earth Engine) &#8599;</a> &middot; <a href="https://www.da.gov.ph/" target="_blank" rel="noopener noreferrer">Dept. of Agriculture &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pinned Leaflet 1.9.4 JS & Chart.js 4.4.3 JS -->
+  <script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+    onerror="window.__ASSET_ERRORS__ = window.__ASSET_ERRORS__ || []; window.__ASSET_ERRORS__.push('The map tool (Leaflet 1.9.4) could not load. Check your internet connection and refresh.');"
+  ></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/chart.js@4.4.3/dist/chart.umd.min.js"
+    onerror="window.__ASSET_ERRORS__ = window.__ASSET_ERRORS__ || []; window.__ASSET_ERRORS__.push('The chart tool (Chart.js 4.4.3) could not load. You can still use the map, but the 12-month rain chart will stay hidden.');"
+  ></script>
+
+  <!-- App config, offline file:// fallback data, and main logic -->
+  <script src="config.js"></script>
+  <script src="data/offline-fallback.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
